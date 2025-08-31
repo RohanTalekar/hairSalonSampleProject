@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend-dotnet", "backend-dotnet", "{5B53B9C9-4F30-C987-7D7A-FE70C231F3D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SalonBookingSystem", "backend-dotnet\SalonBookingSystem\SalonBookingSystem.csproj", "{B79DE00F-0B21-37D4-65D6-69F86E3E5CAB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B79DE00F-0B21-37D4-65D6-69F86E3E5CAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B79DE00F-0B21-37D4-65D6-69F86E3E5CAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B79DE00F-0B21-37D4-65D6-69F86E3E5CAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B79DE00F-0B21-37D4-65D6-69F86E3E5CAB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B79DE00F-0B21-37D4-65D6-69F86E3E5CAB} = {5B53B9C9-4F30-C987-7D7A-FE70C231F3D7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45D33BEE-15D1-4E31-BB3A-123D3C71AF89}
+	EndGlobalSection
+EndGlobal
